@@ -1,0 +1,9 @@
+subject_id,session_1_mean_rt,session_2_mean_rt,faster_in_session_2
+sub-01,0.623,0.56,True
+sub-02,0.636,0.624,True
+sub-03,0.611,0.573,True
+sub-04,0.586,0.56,True
+sub-05,0.606,0.574,True
+sub-06,0.558,0.532,True
+sub-07,0.634,0.563,True
+sub-08,0.608,0.584,True

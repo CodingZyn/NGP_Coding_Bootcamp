@@ -39,3 +39,5 @@ python scripts/plot_behavior.py
 - 'data/processed/correct_trials.csv'
 - 'figures/reaction_time_histogram.png'
 
+## Data Notes
+This data is synthetic and contains no real participant data

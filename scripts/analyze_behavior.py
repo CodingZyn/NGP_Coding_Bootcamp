@@ -97,5 +97,3 @@ print("Medium trials:", medium_count)
 print("Slow trials:", slow_count)
 print("Total classified:", fast_count + medium_count + slow_count)
 print("Rows in dataset:", len(reaction_times))
-
-
